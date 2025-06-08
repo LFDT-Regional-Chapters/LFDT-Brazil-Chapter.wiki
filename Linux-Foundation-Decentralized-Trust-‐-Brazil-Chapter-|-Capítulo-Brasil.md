@@ -12,7 +12,7 @@ Nossos objetivos são:
 * Apoiar na geração de conteúdo em português, envolvendo documentação, material de treinamento, apresentações, dentre outros;
 * Aproximar e evoluir a integração com outros países de língua portuguesa (Portugal, Cabo Verde, Guiné-Bissau, Guiné Equatorial, São Tomé e Príncipe, Angola, Moçambique, Timor Leste, dentre outros grupos e comunidades).
 
-**Atividades **
+**Atividades**
 
 Encontros locais via meetup's. Verifique na seção Grupos de Meetups no Brasil quais são os grupos existentes e faça parte deles;
 Acompanhe!
