@@ -1,2 +1,2 @@
-* [[LFDT Brazil Chapter ‐ Besu Hub]]
-  * [[Calendário ‐ Besu Hub]]
+* [[LFDT Brazil Chapter | Besu Hub]]
+  * [[Calendário | Besu Hub]]
