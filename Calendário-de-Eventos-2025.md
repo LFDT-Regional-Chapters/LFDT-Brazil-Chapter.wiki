@@ -1,4 +1,4 @@
-## 🗓️ Calendário de Eventos - Agosto 2025
+## 🗓️ Agosto 2025
 
 Abaixo está a programação para agosto. Os temas e palestrantes serão definidos e atualizados continuamente.
 
