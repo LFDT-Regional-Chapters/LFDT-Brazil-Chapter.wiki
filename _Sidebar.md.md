@@ -1,2 +1,5 @@
+* [[Home]]
 * [[LFDT Brazil Chapter | Besu Hub]]
     * [[Calendário | Besu Hub]]
+    * [[Como Contribuir]]
+* [[Outra Página Principal]]
