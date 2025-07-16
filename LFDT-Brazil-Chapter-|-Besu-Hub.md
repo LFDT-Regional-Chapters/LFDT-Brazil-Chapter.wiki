@@ -19,4 +19,4 @@ Promover a disseminação do conhecimento sobre blockchain, com ênfase na imple
 Nossa agenda completa de encontros, workshops e reuniões está em uma página dedicada para facilitar a consulta.
 
 
-➡️ **[Consulte aqui o Calendário de Eventos 2025](Calendário-‐-Besu-Hub)**
+➡️ **[Consulte aqui o Calendário de Eventos 2025](Calendário-%7C-Besu-Hub)**
