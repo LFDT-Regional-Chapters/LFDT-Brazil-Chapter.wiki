@@ -11,8 +11,8 @@ Promover a disseminação do conhecimento sobre blockchain, com ênfase na imple
 
 ---
 
-## 🗓️ Calendário de Eventos 2º Semestre de 2025
+## 🗓️ Calendário de Eventos
 
-Abaixo está a programação de encontros para agosto. Os temas e palestrantes serão definidos e atualizados continuamente.
+Nossa agenda completa de encontros, workshops e reuniões está em uma página dedicada para facilitar a consulta.
 
-➡️ **[Consulte aqui o Calendário de Eventos 2025] (Calendário de Eventos - Agosto 2025)**
+➡️ **[Consulte aqui o Calendário de Eventos 2025](Calendário-de-Eventos-‐-Agosto-2025)**
