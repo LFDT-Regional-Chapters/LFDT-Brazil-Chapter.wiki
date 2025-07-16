@@ -27,10 +27,6 @@
 
 ## 🗓️ Setembro 2025
 
-Abaixo está a programação de encontros para o final de 2025. Os temas e palestrantes serão definidos e atualizados continuamente.
-
-### Setembro 2025
-
 | Data         | Hora    | Palestrante | Palestra | Descrição da Palestra | Link da Chamada |
 | ------------ | ------- | ----------- | -------- | --------------------- | --------------- |
 | 01/09/2025   | 19:00   | TBD         | TBD      | TBD                   | TBD             |
