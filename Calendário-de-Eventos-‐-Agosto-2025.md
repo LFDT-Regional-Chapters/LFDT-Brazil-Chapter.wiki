@@ -1,6 +1,6 @@
 ## 🗓️ Agosto 2025
 
-Abaixo está a programação de encontros para agosto. Os temas e palestrantes serão definidos e atualizados continuamente. Fique de olho!
+Abaixo está a programação de encontros para Agosto. Os temas e palestrantes serão definidos e atualizados continuamente.
 
 | Data         | Hora    | Palestrante | Palestra | Descrição da Palestra | Link da Chamada |
 | ------------ | ------- | ----------- | -------- | --------------------- | --------------- |
