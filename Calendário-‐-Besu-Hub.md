@@ -11,7 +11,7 @@ Para mais detalhes sobre cada palestrante, acesse o link a seguir: [Formulário 
 | ----------- | ------ | ------------------- | ------------| --------------------------------------------------------- |
 | 11/08/2025  | 19:00  | Marcos Dias         | BitShop     | TBD                                                       |
 | 18/08/2025  | 19:00  | Malkai Oliveira     | Inmetro     | TBD                                                       |
-| 25/08/2025  | 19:00  | Luiz Felipe Machado | UFES        | Provas de conexão e auditoria utilizando blockchain       |
+| 25/08/2025  | 17:00  | Luiz Felipe Machado | UFES        | Provas de conexão e auditoria utilizando blockchain       |
 
 ### Setembro 2025
 
