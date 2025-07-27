@@ -12,7 +12,7 @@ Abaixo está a programação de encontros para o segundo semestre, ocorrendo sem
 
 ### Setembro 2025
 
-| Data        | Hora   | Palestrante | Instituição | Palestra                                                          |
+| Data        | Hora   | Palestrante | Instituição | Palestra                                                  |
 | ----------- | ------ | ----------- | ------------| --------------------------------------------------------- |
 | 01/09/2025  | 19:00  | TBD         | TBD         | TBD                                                       |
 | 08/09/2025  | 19:00  | TBD         | TBD         | TBD                                                       |
