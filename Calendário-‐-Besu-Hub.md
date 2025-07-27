@@ -1,6 +1,9 @@
 ## 🗓️ Calendário de Eventos 2025 (Encontros Semanais)
 
-Abaixo está a programação de encontros para o segundo semestre, ocorrendo sempre às segundas-feiras. Os temas e palestrantes serão definidos e atualizados continuamente.
+Abaixo está a programação dos encontros previstos para o segundo semestre de 2025, realizados semanalmente às segundas-feiras.
+Os temas e palestrantes serão definidos e atualizados continuamente ao longo do semestre.
+
+Para mais detalhes sobre cada palestrante, acesse o link a seguir: [Formulário do Palestrante](https://docs.google.com/spreadsheets/d/1fs9O8BjylJndxRf9wdNGCEY-_DaDVMn4AZzAZQKshTQ/edit?resourcekey=&gid=16311224#gid=16311224)
 
 ### Agosto 2025
 
