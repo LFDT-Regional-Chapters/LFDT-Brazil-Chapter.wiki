@@ -1,12 +1,51 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><div contenteditable="true" translate="no" class="ProseMirror" style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 16px; line-height: 1.15 !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgba(0, 0, 0, 0) solid 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;"><h2 style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: 700; font-stretch: normal; font-size: 20px; line-height: 1.15 !important; font-family: &quot;Google Sans&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(27, 28, 29) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;">🗓️ Calendário de Eventos 2025 (Encontros Semanais)</h2><p style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 16px; line-height: 1.15 !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(27, 28, 29) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;">Abaixo está a programação de encontros para o segundo semestre. Os temas e palestrantes serão definidos e atualizados continuamente.</p><h3 style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: 700; font-stretch: normal; font-size: 16px; line-height: 1.15 !important; font-family: &quot;Google Sans&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 8px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(27, 28, 29) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;">Agosto 2025</h3>
-Data | Hora | Palestrante | Instituição | Palestra
--- | -- | -- | -- | --
-11/08/2025 | 19:00 | Marcos Dias | BitShop | TBD
-18/08/2025 | 19:00 | Malkai Oliveira | Inmetro | TBD
-25/08/2025 | 19:00 | Luiz Felipe Machado | UFES | Provas de conexão e auditoria utilizando blockchain
+## 🗓️ Calendário de Eventos 2025 (Encontros Semanais)
 
-<p style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: block; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: normal; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 16px; line-height: 1.15 !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(27, 28, 29) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;"><em style="animation: 0s ease 0s 1 normal none running none; appearance: none; background: none 0% 0% / auto repeat scroll padding-box border-box rgba(0, 0, 0, 0); border: 0px none rgb(27, 28, 29); inset: auto; clear: none; clip: auto; color: rgb(27, 28, 29); columns: auto; contain: none; container: none; content: normal; cursor: auto; cx: 0px; cy: 0px; d: none; direction: ltr; display: inline; fill: rgb(0, 0, 0); filter: none; flex: 0 1 auto; float: none; font-style: italic; font-variant: normal; font-size-adjust: none; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 16px; line-height: 1.15 !important; font-family: &quot;Google Sans Text&quot;, sans-serif !important; gap: normal; hyphens: manual; interactivity: auto; isolation: auto; margin-top: 0px !important; margin-right: 0px; margin-bottom: 0px; margin-left: 0px; marker: none; mask: none; offset: normal; opacity: 1; order: 0; orphans: 2; outline: rgb(27, 28, 29) none 0px; overlay: none; padding: 0px; page: auto; perspective: none; position: static; quotes: auto; r: 0px; resize: none; rotate: none; rx: auto; ry: auto; scale: none; speak: normal; stroke: none; transform: none; transition: all; translate: none; visibility: visible; widows: 2; x: 0px; y: 0px; zoom: 1;">&lt;small&gt;Este calendário é dinâmico. Consulte sempre a versão mais recente aqui para informações sobre os eventos.&lt;/small&gt;</em></p></div></body></html><!--EndFragment-->
-</body>
-</html>
+Abaixo está a programação de encontros para o segundo semestre, ocorrendo sempre às segundas-feiras. Os temas e palestrantes serão definidos e atualizados continuamente.
+
+### Agosto 2025
+
+| Data        | Hora   | Palestrante         | Instituição | Palestra                                            |
+| ----------- | ------ | ------------------- | ------------| --------------------------------------------------  |
+| 11/08/2025  | 19:00  | Marcos Dias         | BitShop     | TBD                                                 |
+| 18/08/2025  | 19:00  | Malkai Oliveira     | Inmetro     | TBD                                                 |
+| 25/08/2025  | 19:00  | Luiz Felipe Machado | UFES        | Provas de conexão e auditoria utilizando blockchain |
+
+### Setembro 2025
+
+| Data        | Hora   | Palestrante | Instituição | Palestra |
+| ----------- | ------ | ----------- | ------------| -------- |
+| 01/09/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 08/09/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 15/09/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 22/09/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 29/09/2025  | 19:00  | TBD         | TBD         | TBD      |
+
+### Outubro 2025
+
+| Data        | Hora   | Palestrante | Instituição | Palestra |
+| ----------- | ------ | ----------- | ------------| -------- |
+| 06/10/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 13/10/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 20/10/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 27/10/2025  | 19:00  | TBD         | TBD         | TBD      |
+
+### Novembro 2025
+
+| Data        | Hora   | Palestrante | Instituição | Palestra |
+| ----------- | ------ | ----------- | ------------| -------- |
+| 03/11/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 10/11/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 17/11/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 24/11/2025  | 19:00  | TBD         | TBD         | TBD      |
+
+### Dezembro 2025
+
+| Data        | Hora   | Palestrante | Instituição | Palestra |
+| ----------- | ------ | ----------- | ------------| -------- |
+| 01/12/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 08/12/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 15/12/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 22/12/2025  | 19:00  | TBD         | TBD         | TBD      |
+| 29/12/2025  | 19:00  | TBD         | TBD         | TBD      |
+
+<small>Este calendário é dinâmico. Consulte sempre a versão mais recente aqui para informações sobre os eventos.</small>
