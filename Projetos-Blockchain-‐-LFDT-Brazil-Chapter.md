@@ -2,7 +2,7 @@
 
 ## 📋 Introdução
 
-Esta página documenta projetos públicos que utilizam tecnologias da Linux Foundation Decentralized Trust. Inclui informações sobre iniciativas brasileiras que implementam Hyperledger e outras soluções do ecossistema LFDT.
+Esta página documenta projetos públicos desenvolvidos no Brasil que utilizam tecnologias mantidas pela Linux Foundation Decentralized Trust, oferecendo uma visão abrangente das iniciativas nacionais neste ecossistema.
 
 ## 🚀 Tabela de Projetos
 
@@ -17,20 +17,11 @@ Esta página documenta projetos públicos que utilizam tecnologias da Linux Foun
 
 ## 📋 Sobre Esta Página
 
-**Última atualização:** 24 de novembro de 2025  
-**Status:** Ativo ✅  
+**Última atualização:** 24 de novembro de 2025 
 **Mantido por:** Comunidade LFDT Brazil Chapter  
-**Contribuições:** Aberto para contribuições via Pull Request
 
 ## 🔗 Links Úteis
 
 - [Linux Foundation Decentralized Trust](https://www.lfdecentralizedtrust.org/)
-- [Hyperledger Projects](https://www.hyperledger.org/)
-- [LFDT Brazil Chapter](https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter)
 
 ---
-
-**Notas:**
-- Para adicionar um novo projeto, crie um Pull Request com os dados seguindo o formato da tabela
-- Certifique-se de que o projeto utiliza tecnologias do ecossistema LFDT
-- Inclua links funcionais e informações de contato do mantenedor
