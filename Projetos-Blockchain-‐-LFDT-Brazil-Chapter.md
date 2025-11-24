@@ -2,7 +2,7 @@
 
 ## 📋 Introdução
 
-Esta página documenta projetos públicos desenvolvidos no Brasil que utilizam tecnologias mantidas pela Linux Foundation Decentralized Trust, oferecendo uma visão abrangente das iniciativas nacionais neste ecossistema.
+Esta página documenta projetos desenvolvidos no Brasil que utilizam tecnologias mantidas pela Linux Foundation Decentralized Trust
 
 ## 🚀 Tabela de Projetos
 | Título | Mantenedor | Descrição | Tecnologia | Página | Contato |
@@ -15,22 +15,5 @@ Esta página documenta projetos públicos desenvolvidos no Brasil que utilizam t
 | BBChain Ptah | BBCHAIN | O BBChain Ptah foi desenvolvido para implementar uma abordagem distribuída e modular em redes financeiras, incorporando governança, privacidade e interoperabilidade. Testado na segunda fase do projeto DREX, atingiu os resultados esperados e foi selecionado para a Lift Lab 2025, iniciativa do Banco Central do Brasil e da FENABAC. | Besu | [BBChain Ptah](https://www.bbchain.com.br/) | André Carneiro |
 
 
-## 📋 Sobre Esta Página
-
 **Última atualização:** 24 de novembro de 2025  
-**Status:** Ativo ✅  
 **Mantido por:** Comunidade LFDT Brazil Chapter  
-**Contribuições:** Aberto para contribuições via Pull Request
-
-## 🔗 Links Úteis
-
-- [Linux Foundation Decentralized Trust](https://www.lfdecentralizedtrust.org/)
-- [Hyperledger Projects](https://www.hyperledger.org/)
-- [LFDT Brazil Chapter](https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter)
-
----
-
-**Notas:**
-- Para adicionar um novo projeto, crie um Pull Request com os dados seguindo o formato da tabela
-- Certifique-se de que o projeto utiliza tecnologias do ecossistema LFDT
-- Inclua links funcionais e informações de contato do mantenedor
