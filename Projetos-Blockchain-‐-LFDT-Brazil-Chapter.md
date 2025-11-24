@@ -2,7 +2,7 @@
 
 ## 📋 Introdução
 
-Esta página documenta projetos desenvolvidos no Brasil que utilizam tecnologias mantidas pela Linux Foundation Decentralized Trust
+Esta página documenta projetos desenvolvidos no Brasil que utilizam tecnologias mantidas pela Linux Foundation Decentralized Trust.
 
 ## 🚀 Tabela de Projetos
 | Título | Mantenedor | Descrição | Tecnologia | Página | Contato |
