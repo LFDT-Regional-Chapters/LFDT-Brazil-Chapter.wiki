@@ -1,6 +1,6 @@
 ## Eventos LFDT Brazil Chapter - Blockchain.Rio
 
-Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizados na Blockchain.Rio, funcionando como registro permanente das atividades, painéis, programação e apresentações.
+Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizados na Blockchain.Rio.
 
 **Última atualização:** 28/11/2025
 
