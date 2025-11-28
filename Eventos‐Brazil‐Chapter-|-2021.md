@@ -1,5 +1,25 @@
-# Eventos 2021
+## Eventos LFDT Brazil Chapter - 2021
 
-Registro de eventos do Brazil Chapter da Linux Foundation Decentralized Trust realizados em 2021.
+Esta página documenta todos os eventos realizados pela comunidade LFDT Brazil Chapter durante o ano de 2021.
 
-## Lista de Eventos
+**Última atualização:** 28/11/2025
+
+---
+
+## Tabela Consolidada
+
+| Data | Título | Descrição | Speakers | Gravação | Documentos |
+| --- | --- | --- | --- | --- | --- |
+| 09/03/2021 | Identidade Auto Soberana | Como tecnologias inovadoras podem dar mais poder ao cidadão sobre o que empresas e governos podem acessar das suas informações de identificação. | Fernando Marino, Marcos Sarres, Renato Teixeira | [🎶 Assistir](https://youtu.be/lTS5beRB9IA) | |
+| 15/03/2021 | O que aconteceu com o Hyperledger em 2020 e esperar de 2021 | Brian Behlendorf, Diretor Executivo da Hyperledger, fala sobre o sucesso da Hyperledger nos últimos cinco anos e as metas futuras. | Brian Behlendorf, Marcos Sarres, Renato Teixeira | [🎶 Assistir](https://youtu.be/1DtsvrS4LPs) | |
+| 01/04/2021 | Blockchain aplicado ao Comércio Exterior | Carlos Rischioto apresenta como Blockchain pode acelerar processos de comércio exterior, integrando exportadores, importadores, transportadoras, aduanas e bancos em uma rede confiável que reduz burocracia. | Carlos Rischioto | [🎶 Assistir](https://youtu.be/ymNv0fWnuYc) | |
+| 12/04/2021 | Registro Notarial | A tecnologia Blockchain pode ajudar cartórios a aumentar velocidade e reduzir burocracia. O CEO da Growth Tech apresentará conceitos e projetos Hyperledger aplicados aos cartórios. | Hugo Pierre | [🎶 Assistir](https://youtu.be/3y-09WgHUS4) | |
+| 29/04/2021 | Blockchain como apoio na cadeia logística do agronegócio | Como o agronegócio pode se beneficiar da tecnologia Blockchain? O CTO da EcoTrace apresentará conceitos e projetos de rastreabilidade aplicados ao supplychain do agronegócio. | Eric Luque | [🎶 Assistir](https://youtu.be/30btP_XsH_I) | |
+| 10/05/2021 | Debate sobre tecnologias Blockchain - Corda / Ethereum / Hyperledger | Guillermo Díaz, Sebastian Wain e Luiz Jeronymo discutirão tecnologia inovadora e seu futuro. Corda, Ethereum e Hyperledger Fabric serão apresentados com seus casos de uso. | Luiz F. Jeronymo, Sebastian Raul Wain, Guillermo Díaz | [🎶 Assistir](https://youtu.be/YdBr2329vf8) | [Corda Training](https://training.corda.net/), [Slack Corda](http://slack.corda.net/), [Youtube Corda](https://www.youtube.com/c/Cordablockchain/videos) |
+| 27/05/2021 | Blockchain como ferramenta na gestão de dados da saúde | Como o Blockchain pode beneficiar o segmento de Healthcare? A tecnologia garante confiança e privacidade de dados de saúde. O CEO da IASIS Tech apresentará conceitos e projetos aplicados à saúde. | Diógenes Firmiano | [🎶 Assistir](https://youtu.be/f0uKHlMrgMg) | |
+| 24/06/2021 | Rede Nacional Blockchain de aplicações de interesse público e combate à fraude | A tecnologia Blockchain pode combater fraudes e reduzir burocracia no setor público brasileiro através de maior transparência e eficiência. Suzana Maranhão apresentará conceitos e projetos de inovação para melhorar a gestão pública. | Suzana Maranhão | [🎶 Assistir](https://youtu.be/W-QIkqntmRE) | |
+| 22/07/2021 | Jornalismo na era do Blockchain e criptoativos | A jornalista Claudia Mancini do portal Blocknews apresentará o mundo das notícias sobre Blockchain e criptoativos. Imperdível para amantes da tecnologia Blockchain e entusiastas do jornalismo. | Claudia Mancini | [🎶 Assistir](https://youtu.be/beTJ7KJzvzc) | |
+| 19/08/2021 | Composição de Frameworks Hyperledger Fabric em Redes Blockchain | O especialista Magno Cavalcante apresenta detalhes técnicos sobre desenvolvimento e arquitetura de redes Hyperledger Fabric, abordando configuração de frameworks, ordenadores Raft, monitoramento e verificação de chaincodes em ambientes produtivos. | Magno Cavalcante | [🎶 Assistir](https://youtu.be/N-WD3MBlbAE) | |
+| 02/09/2021 | Tecnologia Blockchain aplicada à segurança alimentar | A tecnologia Blockchain pode melhorar a segurança alimentar ao integrar fabricantes, distribuidores e varejistas em uma rede confiável. Carlos Rischioto apresentará conceitos e projetos Hyperledger aplicados ao setor. | Carlos Rischioto | [🎶 Assistir](https://youtu.be/0JM-inM3NLo) | |
+| 16/09/2021 | Plataforma no-code para implantação e gerenciamento de redes Hyperledger Fabric | A criação de redes Blockchain Hyperledger Fabric envolve desafios técnicos complexos. Samuel Venzi (CTO da GoLedger) apresentará o GoFabric, plataforma no-code para deployment de redes Fabric sem necessidade de programação. | Samuel Venzi | [🎶 Assistir](https://youtu.be/ghdBQzSR1-o) | |
+| 28/10/2021 | DIDoT: Framework para Identidade Descentralizada em Internet das Coisas | A adoção de IoT enfrenta desafios de segurança, principalmente na identificação de dispositivos conectados. O laboratório Blockchain do CPQD criou uma solução usando identidade digital descentralizada para dispositivos IoT. | Ingrid Barbosa, Mateus de Sousa | [🎶 Assistir](https://youtu.be/62mYPviPrSY) | |
