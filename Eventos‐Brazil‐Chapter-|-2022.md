@@ -6,7 +6,7 @@ Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizado
 
 ---
 
-## Tabela Consolidada
+## Eventos de 2022
 
 | Data | Título | Descrição | Speakers | Gravação | Documentos |
 | --- | --- | --- | --- | --- | --- |
