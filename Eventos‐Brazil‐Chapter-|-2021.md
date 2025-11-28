@@ -1,12 +1,12 @@
 ## Eventos LFDT Brazil Chapter - 2021
 
-Esta página documenta todos os eventos realizados pela comunidade LFDT Brazil Chapter durante o ano de 2021.
+Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizados em 2021.
 
 **Última atualização:** 28/11/2025
 
 ---
 
-## Tabela Consolidada
+## Eventos de 2023
 
 | Data | Título | Descrição | Speakers | Gravação | Documentos |
 | --- | --- | --- | --- | --- | --- |
