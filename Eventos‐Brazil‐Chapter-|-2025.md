@@ -1,5 +1,9 @@
-# Eventos 2025
+## Eventos LFDT Brazil Chapter - 2025
 
-Registro de eventos do Brazil Chapter da Linux Foundation Decentralized Trust realizados em 2025.
+Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizados em 2025.
 
-## Lista de Eventos
+**Última atualização:** 
+
+---
+
+**2. Eventos de 2025**
