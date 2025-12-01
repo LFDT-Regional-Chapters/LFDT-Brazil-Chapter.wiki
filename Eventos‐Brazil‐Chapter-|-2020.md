@@ -1,6 +1,6 @@
 ## Eventos‐Brazil‐Chapter | 2020
 
 | Data | Título | Descrição | Speakers | Gravação | Documentos |
-| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | ----- | --- | --- |
 | 25/06/2020 | Hyperledger Aries E Caso De Uso Identidade Digital Autossoberana | O conceito de Identidade Digital Autossoberana é um dos temas mais inovadores e disruptivos habilitados pelo uso de Blockchain, prometendo transformar drasticamente a forma com a qual nossos dados são acessados, processados e utilizados. Além disso, Identidade Autossoberana é apontada como tema chave para o mundo LGPD. | Stephen Curran, John Jordan | [Assistir](https://www.youtube.com/watch?v=-Z3w_1tuQdE) |  |
 | 25/06/2020 | Primeiro Encontro Virtual da Comunidade Brasil | Hyperledger Fabric 2.0 vem com muitos recursos novos e aprimorados para usuários e operadores incluindo padrões de privacidade, suporte para novos aplicativos, novos recursos para peers operacionais, governça para contratos inteligentes, etc. | Bernardo Madeira | [Assistir](https://www.youtube.com/watch?v=z8a4262UXhQ) |  |
