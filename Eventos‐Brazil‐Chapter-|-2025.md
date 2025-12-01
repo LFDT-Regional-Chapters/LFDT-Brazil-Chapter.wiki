@@ -1,9 +1,31 @@
-## Eventos LFDT Brazil Chapter - 2025
+## Eventos‐Brazil‐Chapter | 2025
 
-Esta página reúne todos os eventos da comunidade LFDT Brazil Chapter realizados em 2025.
+| Data | Título | Descrição | Speakers | Gravação | Documentos |
+| --- | --- | --- | --- | --- | --- |
 
-**Última atualização:** 
-
----
-
-**2. Eventos de 2025**
+| 24/11/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=YUnKXf2gCwE&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=1) |  |
+| 27/10/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=nc5pFQZgdaU&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=2) |  |
+| 20/10/2025 | Sistema Blockchain de Medição e Monitoramento | Sistema Blockchain de Medição e Monitoramento de Cadeias de Suprimentos com Medidores Inteligentes como Oráculos de Confiança. Aplicações reais de blockchain em IoT, dados e automação industrial. | Malkai Oliveira | [Assistir](https://www.youtube.com/watch?v=2N8RrhlSH8s&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=3) |  |
+| 08/10/2025 | Observatório Nacional de Blockchain e Projeto Ilíada da RNP |  | Leandro Ciuffo | [Assistir](https://www.youtube.com/watch?v=qgnp0lWURj4&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=4) |  |
+| 29/09/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=UAly2wZRtwk&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=5) |  |
+| 18/09/2025 | Harpo-ZK: protocolo de privacidade para redes e apps EVM | Harpo-ZK, é uma solução modular que combina UTXO, árvore de Merkle por compromissos e provas de conhecimento-zero (ZKPs) para validar operações privadas preservando integridade (conservação de valores, prevenção de double-spend via nullifiers) e permitindo auditoria seletiva quando necessário. | Marco Fernandes (Sicoob), Juliano Pereira Sales | [Assistir](https://www.youtube.com/watch?v=qbUtlwZi5kQ&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=6) |  |
+| 02/09/2025 | Ptah: Privacidade e Interoperabilidade para Ecossistemas Financeiros | Ptah é um framework que foi destaque nas propostas para o piloto do Drex, a plataforma da moeda digital brasileira em desenvolvimento pelo Banco Central. O Ptah foi concebido para oferecer uma arquitetura modular que alia privacidade by design, segurança criptográfica, atomicidade de transações e composabilidade. | Rodrigo Gonçalves Bueno, André Luiz De Souza Carneiro, João Paulo Aragão Pereira | [Assistir](https://www.youtube.com/watch?v=JuVM0tLGdSY&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=7) |  |
+| 25/08/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=IhlDaB_tb24&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=8) |  |
+| 24/07/2025 | Besu Criptografia + Permissioning e Privacidade | LFDT Brazil Chapter's Besu Learning Group. | Alexandre Gomes | [Assistir](https://www.youtube.com/watch?v=bc3QV3BZfL4&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=11) |  |
+| 24/07/2025 | Encontro Extra (Quiz Q&A) | LFDT Brazil Chapter's Besu Learning Group. | Mariana Benedett | [Assistir](https://www.youtube.com/watch?v=pkLGhawvXNQ&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=13) |  |
+| 23/07/2025 | Besu Core Concepts 3 | LFDT Brazil Chapter's Besu Learning Group. | Alexandre Gomes, Luiz Gustavo | [Assistir](https://www.youtube.com/watch?v=yDo_d96swbk&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=17) |  |
+| 23/07/2025 | Encontro Extra (Quiz Q&A) – Perguntas e respostas sobre Core Concepts, discussão e flashcards | LFDT Brazil Chapter's Besu Learning Group. | Mariana Benedett | [Assistir](https://www.youtube.com/watch?v=MLRYm_snCtg&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=18) |  |
+| 09/07/2025 | Melhorando a proteção de dados sensíveis em blockchains permissionadas | Foco na arquitetura da solução "Confidentialchain", proposta como um esquema de criptografia híbrida para agregar as características de confidencialidade e não repúdio a um sistema de armazenamento de dados confidenciais, executado em uma rede blockchain permissionada. | Magno Alves Cavalcante, José Antônio Moreira Xexéo, Anderson Fernandes Pereira Dos Santos | [Assistir](https://www.youtube.com/watch?v=OwXhzzQtCKQ) |  |
+| 26/06/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=lTJ6gzyo_ww) |  |
+| 04/06/2025 | Flashcards Perguntas Gerais | LFDT Brazil Chapter's Besu Learning Group | Mariana Benedett | [Assistir](https://www.youtube.com/watch?v=vhoi4jOTPiY&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=9) |  |
+| 26/05/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=i5YcG9KdvF8) |  |
+| 19/05/2025 | RSA Conference |  | Alexandre Gomes | [Assistir](https://www.youtube.com/watch?v=WSwlmyerENI&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=10) |  |
+| 19/05/2025 | Besu Monitoring | LFDT Brazil Chapter's Besu Learning Group | Phillip | [Assistir](https://www.youtube.com/watch?v=bCU6drAs1uw&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=12) |  |
+| 29/04/2025 | Evoluindo para um Futuro Descentralizado: LF Decentralized Trust | Neste encontro, Daniela compartilhará sua visão sobre o papel das tecnologias descentralizadas de código aberto na construção de infraestruturas digitais mais eficientes, seguras e inclusivas. | Daniela Barbosa | [Assistir](https://www.youtube.com/watch?v=da8ZVrykbLo) |  |
+| 14/04/2025 | Besu Transactions e Storage | LFDT Brazil Chapter's Besu Learning Group | João Dantas | [Assistir](https://www.youtube.com/watch?v=vFZTsleA0G0&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=14) |  |
+| 08/04/2025 | Criando redes Blockchain sem Complexidade: Plataforma GoChain | Samuel apresentará a plataforma GoChain, desenvolvida pela GoLedger, empresa membro da LFDT. | Samuel Venzi | [Assistir](https://www.youtube.com/watch?v=rVU1UvIPt6M) |  |
+| 07/04/2025 | Besu Networking 2 | LFDT Brazil Chapter's Besu Learning Group. | Tomas, Phillip | [Assistir](https://www.youtube.com/watch?v=I8VkgRHsRyM&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=15) |  |
+| 31/03/2025 | Besu Networking 1 | LFDT Brazil Chapter's Besu Learning Group. | Tomas | [Assistir](https://www.youtube.com/watch?v=UXYmTL0zNjo&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=16) |  |
+| 17/03/2025 | Besu Core Concepts 2 | LFDT Brazil Chapter's Besu Learning Group. | Luiz Gustavo, Leandro Araujo | [Assistir](https://www.youtube.com/watch?v=kJY2srOzkf8&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=19) |  |
+| 10/03/2025 | Besu Core Concepts 1 | LFDT Brazil Chapter's Besu Learning Group. | Luiz Gustavo, Leandro Araujo | [Assistir](https://www.youtube.com/watch?v=4ZzaNHfE5tU&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=20) |  |
+| 24/02/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=Tdp2HhAUv5M) |  |
