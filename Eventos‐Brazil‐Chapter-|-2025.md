@@ -2,7 +2,6 @@
 
 | Data | Título | Descrição | Speakers | Gravação | Documentos |
 | --- | --- | --- | --- | --- | --- |
-
 | 24/11/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=YUnKXf2gCwE&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=1) |  |
 | 27/10/2025 | Brazil Chapter Meeting |  |  | [Assistir](https://www.youtube.com/watch?v=nc5pFQZgdaU&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=2) |  |
 | 20/10/2025 | Sistema Blockchain de Medição e Monitoramento | Sistema Blockchain de Medição e Monitoramento de Cadeias de Suprimentos com Medidores Inteligentes como Oráculos de Confiança. Aplicações reais de blockchain em IoT, dados e automação industrial. | Malkai Oliveira | [Assistir](https://www.youtube.com/watch?v=2N8RrhlSH8s&list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf&index=3) |  |
