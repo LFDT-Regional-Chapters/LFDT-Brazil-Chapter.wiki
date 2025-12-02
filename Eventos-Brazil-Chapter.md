@@ -4,7 +4,7 @@ Bem-vindo à página de Eventos do Brazil Chapter da Linux Foundation Decentrali
 
 ## Eventos Online
 
-- [[Eventos‐Brazil‐Chapter | 2020]]
+- [Eventos‐Brazil‐Chapter | 2020 ] (LFDT-Brazil-Chapter/wiki/Eventos‐Brazil‐Chapter-%7C-2020)
 - [[Eventos‐Brazil‐Chapter | 2021]]
 - [[Eventos‐Brazil‐Chapter | 2022]]
 - [[Eventos‐Brazil‐Chapter | 2023]]
