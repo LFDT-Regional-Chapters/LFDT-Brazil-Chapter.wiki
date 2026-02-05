@@ -6,10 +6,13 @@ Bem-vindo ao repositório oficial do **Capítulo Brasil da Linux Foundation Dece
 Este espaço tem como objetivo organizar, documentar e compartilhar as iniciativas da comunidade brasileira em torno de blockchain, identidade digital, tokenização de ativos e tecnologias descentralizadas.
 
 
+
 ## Sobre a LFDT
 A **Linux Foundation Decentralized Trust (LFDT)** é a evolução da Hyperledger Foundation, atuando globalmente para promover ecossistemas abertos, confiáveis e interoperáveis de tecnologias descentralizadas.
 
 O Capítulo Brasil faz parte dessa rede internacional de comunidades locais, conectando desenvolvedores, empresas, pesquisadores, reguladores e a sociedade civil para colaborar no desenvolvimento e adoção dessas tecnologias no país.
+
+
 
 ## Objetivos do Capítulo Brasil
 - Promover a troca de conhecimento e experiências em blockchain e tecnologias descentralizadas.  
@@ -17,6 +20,8 @@ O Capítulo Brasil faz parte dessa rede internacional de comunidades locais, con
 - Conectar a comunidade brasileira ao ecossistema internacional da LFDT.  
 - Fomentar boas práticas de governança, privacidade, interoperabilidade e segurança.  
 - Aproximar academia, setor público, mercado e sociedade civil.  
+
+
 
 ## Como participar
 O Capítulo Brasil é uma comunidade aberta. Todos são bem-vindos a contribuir.  
@@ -27,6 +32,8 @@ Você pode participar de diferentes formas:
 - Entrar nos canais de comunicação (Discord, LinkedIn, listas de e-mail).  
 - Contribuir com projetos e iniciativas em andamento.  
 - Ajudar na produção de conteúdo, tradução e documentação.  
+
+
 
 ## Redes Sociais
 
