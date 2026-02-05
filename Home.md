@@ -5,8 +5,6 @@
 Bem-vindo ao repositório oficial do **Capítulo Brasil da Linux Foundation Decentralized Trust (LFDT)**.  
 Este espaço tem como objetivo organizar, documentar e compartilhar as iniciativas da comunidade brasileira em torno de blockchain, identidade digital, tokenização de ativos e tecnologias descentralizadas.
 
-Estamos em processo de migração da [plataforma antiga](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
-
 
 ## Sobre a LFDT
 A **Linux Foundation Decentralized Trust (LFDT)** é a evolução da Hyperledger Foundation, atuando globalmente para promover ecossistemas abertos, confiáveis e interoperáveis de tecnologias descentralizadas.
@@ -62,6 +60,10 @@ Detalhes em [`/docs/governance/charter.md`](./docs/governance/charter.md)
 - [`/docs/resources/communication-channels.md`](./docs/resources/communication-channels.md) – como entrar em contato  
 - [`/docs/resources/faq.md`](./docs/resources/faq.md) – perguntas frequentes  
 - [`/docs/resources/onboarding.md`](./docs/resources/onboarding.md) – guia para novos membros  
+
+## Repositório arquivado
+
+Estamos em processo de migração da [plataforma antiga](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
 
 ## Licença
 Este repositório e sua documentação estão disponíveis sob a licença **Creative Commons Attribution 4.0 International (CC BY 4.0)**, salvo indicação em contrário.  
