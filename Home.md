@@ -2,6 +2,7 @@
 
 
 Bem-vindo ao repositório oficial do **Capítulo Brasil da Linux Foundation Decentralized Trust (LFDT)**.  
+
 Este espaço tem como objetivo organizar, documentar e compartilhar as iniciativas da comunidade brasileira em torno de blockchain, identidade digital, tokenização de ativos e tecnologias descentralizadas.
 
 
@@ -27,36 +28,38 @@ O Capítulo Brasil é uma comunidade aberta. Todos são bem-vindos a contribuir.
 
 Você pode participar de diferentes formas:
 
-- Participar dos eventos e meetups promovidos pelo Capítulo Brasil.  
+- Participar das reuniões e eventos promovidos pelo Capítulo Brasil.  
 - Entrar nos canais de comunicação (Discord, LinkedIn, listas de e-mail).  
 - Contribuir com projetos e iniciativas em andamento.  
 - Ajudar na produção de conteúdo, tradução e documentação.  
 
 
+## Canais Oficiais e Redes
 
-## Redes Sociais
+- 🌐 **Site da Linux Foundation Decentralized Trust**  
+  <https://www.lfdecentralizedtrust.org/>
 
-🌐 Site da Linux Foundation Decentralized Trust  
-https://www.lfdecentralizedtrust.org/ 
+- 🎥 **Vídeos do Capítulo Brasil no YouTube**  
+  <https://www.youtube.com/playlist?list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf>
 
-🎥 Vídeos do Capítulo Brasil no Youtube:
-https://www.youtube.com/playlist?list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf 
+- 💬 **Discord do Capítulo Brasil**  
+  <https://discord.com/channels/905194001349627914/943207619508723723>
 
-💬 Discord do Capítulo Brasil:
-https://discord.com/channels/905194001349627914/943207619508723723
+- 📩 **Mailing list**  
+  <https://lists.hyperledger.org/g/community-brazil-chapter>
 
-📩 Mailing list:
-https://lists.hyperledger.org/g/community-brazil-chapter 
+- 📚 **Wiki**  
+  <https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter/wiki>
 
-📚 Wiki:
-https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter/wiki
+- 🔗 **LinkedIn**  
+  <https://www.linkedin.com/company/lfdtchapterbrasil/>
 
-🔗 Linkedin:
-https://www.linkedin.com/company/lfdtchapterbrasil/ 
-                      
-🗄️ Repositório Arquivado
-Estamos em processo de migração da [plataforma antiga](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
- 
+---
+
+### 🗄️ Repositório Arquivado
+
+Este repositório encontra-se arquivado. Estamos em processo de migração do conteúdo da  
+[plataforma anterior](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
 
 ## Colaboração baseada no respeito começa aqui
 O Capítulo Brasil da Linux Foundation Decentralized Trust (LFDT) segue e adota integralmente o Código de Conduta da LFDT, que orienta o comportamento, as interações e a convivência na comunidade. 
