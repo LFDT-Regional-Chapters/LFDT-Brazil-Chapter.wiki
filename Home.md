@@ -20,6 +20,7 @@ O Capítulo Brasil faz parte dessa rede internacional de comunidades locais, con
 
 ## Como participar
 O Capítulo Brasil é uma comunidade aberta. Todos são bem-vindos a contribuir.  
+
 Você pode participar de diferentes formas:
 
 - Participar dos eventos e meetups promovidos pelo Capítulo Brasil.  
@@ -27,17 +28,40 @@ Você pode participar de diferentes formas:
 - Contribuir com projetos e iniciativas em andamento.  
 - Ajudar na produção de conteúdo, tradução e documentação.  
 
-## Governança
-O Capítulo Brasil segue o [Charter Global da LFDT](https://www.lfdecentralizedtrust.org) e possui diretrizes próprias de atuação local.
+## Redes Sociais
 
-- Chairs: responsáveis pela coordenação geral do Capítulo Brasil.  
-- Voluntários: membros que apoiam projetos, eventos e iniciativas.  
+Redes Sociais do Capítulo Brasil
 
-Detalhes em [`/docs/governance/charter.md`](./docs/governance/charter.md)
+
+Também aproveito para lembrar que temos vários canais de comunicação e conteúdo do Capítulo Brasil da LFDT:
+
+🌐 Site da Linux Foundation Decentralized Trust  
+https://www.lfdecentralizedtrust.org/ 
+
+🎥 Vídeos do Capítulo Brasil no Youtube:
+https://www.youtube.com/playlist?list=PL0MZ85B_96CHEj90NHTX9E7VpOVXC7Gwf 
+
+💬 Discord do Capítulo Brasil:
+https://discord.com/channels/905194001349627914/943207619508723723
+
+📩 Mailing list:
+https://lists.hyperledger.org/g/community-brazil-chapter 
+
+📚 Wiki:
+https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter/wiki
+
+🔗 Linkedin:
+https://www.linkedin.com/company/lfdtchapterbrasil/ 
+
+E também um grupo no Discord
+https://discord.gg/hyperledger
+(# brazil-chapter) 
+                      
 
 ## Repositório arquivado
 
 Estamos em processo de migração da [plataforma antiga](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
+
 
 ## Licença
 Este repositório e sua documentação estão disponíveis sob a licença **Creative Commons Attribution 4.0 International (CC BY 4.0)**, salvo indicação em contrário.  
