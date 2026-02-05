@@ -54,7 +54,7 @@ Você pode participar de diferentes formas:
 - 🔗 **LinkedIn**  
   <https://www.linkedin.com/company/lfdtchapterbrasil/>
 
-- 🟢 **Grupo de WhatsApp do Capítulo Brasil da LFDT  
+- 🟢 **Grupo de WhatsApp do Capítulo Brasil da LFDT**  
   <https://docs.google.com/forms/d/e/1FAIpQLSfIB_wG_CnQ89j-g5-E_lQ2p7_fz9PgnyrQHLsyaZjWMutXAg/viewform?usp=preview>
 
 ---
