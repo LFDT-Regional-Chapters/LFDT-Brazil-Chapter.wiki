@@ -1,6 +1,3 @@
-Welcome to the LFDT-Brazil-Chapter wiki!
-
-
 # Linux Foundation Decentralized Trust (LFDT) - Capítulo Brasil
 
 ![Logo do Capítulo Brasil da LFDT](docs/images/LFDT_BR_Chapter_Logo.png)
