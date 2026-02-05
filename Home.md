@@ -52,9 +52,13 @@ https://www.linkedin.com/company/lfdtchapterbrasil/
 ## Repositório arquivado
 
 Estamos em processo de migração da [plataforma antiga](https://lf-hyperledger.atlassian.net/wiki/spaces/CP/pages/17432619/Linux+Foundation+Decentralized+Trust+-+Brazil+Chapter+Cap+tulo+Brasil) para este novo espaço.
+ 
+
+## Colaboração baseada no respeito começa aqui
+O Capítulo Brasil da Linux Foundation Decentralized Trust (LFDT) segue e adota integralmente o Código de Conduta da LFDT, que orienta o comportamento, as interações e a convivência na comunidade. 
+[Código de Conduta](www.lfdecentralizedtrust.org/code-of-conduct)
 
 
 ## Licença
-Este repositório e sua documentação estão disponíveis sob a licença **Creative Commons Attribution 4.0 International (CC BY 4.0)**, salvo indicação em contrário.  
+Este repositório e sua documentação estão disponíveis sob a licença **Creative Commons Attribution 4.0 International (CC BY 4.0)**, salvo indicação em contrário. 
 
-Para dúvidas e sugestões, entre em contato pelo [LinkedIn](https://www.linkedin.com/company/lfdtbrasil) ou participe dos nossos eventos no [Meetup](https://www.meetup.com/lfdt-sao-paulo).
