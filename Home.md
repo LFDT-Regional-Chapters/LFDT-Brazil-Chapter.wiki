@@ -27,27 +27,6 @@ Você pode participar de diferentes formas:
 - Contribuir com projetos e iniciativas em andamento.  
 - Ajudar na produção de conteúdo, tradução e documentação.  
 
-Mais detalhes em [`/docs/resources/onboarding.md`](./docs/resources/onboarding.md)
-
-## Eventos
-Organizamos eventos presenciais e online para compartilhar conhecimento e fortalecer a comunidade.
-
-Alguns eventos já realizados:
-- Hyperledger Day @ Blockchain Rio (2024)  
-- Tokenização de Ativos Reais (2024)  
-- Ptah: Privacidade e Interoperabilidade para Ecossistemas Financeiros (2025)  
-
-Lista completa em [`/docs/events/`](./docs/events/)
-
-## Projetos
-O Capítulo Brasil apoia discussões e provas de conceito em áreas como:
-- Identidade Digital  
-- Tokenização de Ativos Imobiliários  
-- Integração com o Real Digital (DREX)  
-- Privacidade e Interoperabilidade (Framework Ptah)  
-
-Mais em [`/docs/projects/`](./docs/projects/)
-
 ## Governança
 O Capítulo Brasil segue o [Charter Global da LFDT](https://www.lfdecentralizedtrust.org) e possui diretrizes próprias de atuação local.
 
@@ -55,11 +34,6 @@ O Capítulo Brasil segue o [Charter Global da LFDT](https://www.lfdecentralizedt
 - Voluntários: membros que apoiam projetos, eventos e iniciativas.  
 
 Detalhes em [`/docs/governance/charter.md`](./docs/governance/charter.md)
-
-## Recursos
-- [`/docs/resources/communication-channels.md`](./docs/resources/communication-channels.md) – como entrar em contato  
-- [`/docs/resources/faq.md`](./docs/resources/faq.md) – perguntas frequentes  
-- [`/docs/resources/onboarding.md`](./docs/resources/onboarding.md) – guia para novos membros  
 
 ## Repositório arquivado
 
