@@ -30,11 +30,6 @@ Você pode participar de diferentes formas:
 
 ## Redes Sociais
 
-Redes Sociais do Capítulo Brasil
-
-
-Também aproveito para lembrar que temos vários canais de comunicação e conteúdo do Capítulo Brasil da LFDT:
-
 🌐 Site da Linux Foundation Decentralized Trust  
 https://www.lfdecentralizedtrust.org/ 
 
@@ -52,10 +47,6 @@ https://github.com/LFDT-Regional-Chapters/LFDT-Brazil-Chapter/wiki
 
 🔗 Linkedin:
 https://www.linkedin.com/company/lfdtchapterbrasil/ 
-
-E também um grupo no Discord
-https://discord.gg/hyperledger
-(# brazil-chapter) 
                       
 
 ## Repositório arquivado
